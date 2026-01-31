@@ -8,7 +8,7 @@ const TaskList = () => {
   const status = params.get("status");
 
   useEffect(() => {
-    let url = "http://localhost:8802/api/tasks";
+    let url = "https://dashboard-ui-inhancement-backend.onrender.com/api/tasks";
     if (status) url += `?status=${status}`;
 
     axios.get(url).then(res => setTasks(res.data));

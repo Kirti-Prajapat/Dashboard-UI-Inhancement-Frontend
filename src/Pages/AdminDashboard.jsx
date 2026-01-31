@@ -35,7 +35,7 @@ const Dashboard = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:8802/api/dashboard")
+      .get("https://dashboard-ui-inhancement-backend.onrender.com/api/dashboard")
       .then(res => setData(res.data))
       .catch(err => console.log("API Error:", err));
   }, []);

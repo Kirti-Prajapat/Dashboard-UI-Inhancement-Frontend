@@ -5,7 +5,7 @@ const EmployeeList = () => {
   const [employees, setEmployees] = useState([]);
 
   useEffect(() => {
-    axios.get("http://localhost:8802/api/employees")
+    axios.get("https://dashboard-ui-inhancement-backend.onrender.com/api/employees")
       .then(res => setEmployees(res.data));
   }, []);
 
